@@ -23,8 +23,8 @@ A simple **To-Do List** web application built using **Golang**, **HTML**, **CSS*
 
 ## 📂 Project Structure
 ```
-/go-todo-app
-│── main.go        # Go backend server
+/to-do-list
+│── to-do.go       # Go backend server
 │── tasks.json     # Task storage file
 │── /static
 │   │── to-do.html # Frontend UI
@@ -50,13 +50,13 @@ To run the project locally, follow these steps:
 - Clone the repository:
 
    ```bash
-   git clone https://github.com/AnirudhKaplish/go-todo-app.git
-   cd go-todo-app
+   git clone https://github.com/AnirudhKaplish/to-do-list.git
+   cd to-do-list
    ```
 
 ### **Run the Server**
    ```bash
-   go run main.go
+   go run to-do.go
    ```
 
 ### **Open in Browser**
