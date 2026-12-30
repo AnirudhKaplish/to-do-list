@@ -1,0 +1,25 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/to-do
+/to-do-list
+
+# Tests and coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace and dependencies
+go.work
+go.work.sum
+vendor/
+
+# Local settings, editors and system files
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
